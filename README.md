@@ -51,4 +51,4 @@ The `dplace` and `dlist` themes are modified versions of themes by [wpWax](https
 
 ## Author
 
-Athan (Techxtreme)
+Atharva (Techxtreme)
