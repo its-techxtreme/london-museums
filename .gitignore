@@ -1,0 +1,41 @@
+# Curated snapshot of a WordPress project. Ignore everything by default,
+# then re-include only the files representing the project's own work.
+*
+
+!README.md
+!.gitignore
+
+# Final build: modified dPlace theme (root-level source files only)
+!london-museums/
+!london-museums/app/
+!london-museums/app/public/
+!london-museums/app/public/wp-content/
+!london-museums/app/public/wp-content/themes/
+!london-museums/app/public/wp-content/themes/dplace/
+!london-museums/app/public/wp-content/themes/dplace/*.php
+!london-museums/app/public/wp-content/themes/dplace/*.css
+
+# Final build: custom museum directory plugin
+!london-museums/app/public/html website (reference)/
+!london-museums/app/public/html website (reference)/project/
+!london-museums/app/public/html website (reference)/project/london-museums-directory/
+!london-museums/app/public/html website (reference)/project/london-museums-directory/**
+
+# Final build: local server configuration templates
+!london-museums/conf/
+!london-museums/conf/**
+
+# Final build: example screenshot
+!london-museums/app/public/Screenshots/
+!london-museums/app/public/Screenshots/londonmuseums-home.png
+
+# Earlier iteration: modified dList theme
+!museums/
+!museums/app/
+!museums/app/public/
+!museums/app/public/wp-content/
+!museums/app/public/wp-content/themes/
+!museums/app/public/wp-content/themes/dlist/
+!museums/app/public/wp-content/themes/dlist/*.php
+!museums/app/public/wp-content/themes/dlist/*.css
+!museums/app/public/wp-content/themes/dlist/*.md

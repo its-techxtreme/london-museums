@@ -1,0 +1,432 @@
+/**
+ * Mobile-Specific Fixes for London Museums Directory
+ * Addresses common mobile viewport and migration issues
+ */
+
+/* Mobile Header Fixes - BALANCED SIZE */
+@media (max-width: 768px) {
+    /* Target the actual custom header being used */
+    .custom-header {
+        height: 65px !important;
+        min-height: 65px !important;
+        max-height: 65px !important;
+        padding: 8px 0 !important;
+        margin: 0 !important;
+        overflow: hidden !important;
+    }
+    
+    .custom-header .header-content {
+        height: 65px !important;
+        min-height: 65px !important;
+        max-height: 65px !important;
+        padding: 0 20px !important;
+        margin: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+    }
+    
+    /* Fix logo section - balanced size */
+    .custom-header .logo-section {
+        display: flex !important;
+        align-items: center !important;
+        gap: 8px !important;
+        height: auto !important;
+        min-height: auto !important;
+        max-height: 50px !important;
+    }
+    
+    /* Make logo image balanced size */
+    .custom-header .logo-section img {
+        height: 35px !important;
+        width: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        object-fit: cover !important;
+        object-position: center !important;
+    }
+    
+    /* Make logo text balanced size */
+    .custom-header .logo-text {
+        font-size: 16px !important;
+        font-weight: bold !important;
+        letter-spacing: 1px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        line-height: 1.2 !important;
+    }
+    
+    /* Fix nav section */
+    .custom-header .nav-section {
+        height: auto !important;
+        min-height: auto !important;
+        display: flex !important;
+        align-items: center !important;
+    }
+    
+    /* Make hamburger menu balanced size */
+    .custom-header .mobile-menu-toggle {
+        padding: 8px !important;
+        margin: 0 !important;
+        height: 35px !important;
+        width: 35px !important;
+        font-size: 18px !important;
+        background: none !important;
+        border: none !important;
+        color: white !important;
+    }
+    
+    /* Ensure hero section starts below header - ONLY for page-hero, not homepage hero-section */
+    .page-hero,
+    .museum-map-page .page-hero,
+    .london-museums-page .page-hero,
+    .page-content,
+    .main-content {
+        margin-top: 0 !important;
+        padding-top: 75px !important;
+    }
+    
+    /* Ensure hero content is readable on mobile */
+    .page-hero-content {
+        padding: 20px 15px !important;
+        margin: 10px !important;
+        background: rgba(0, 0, 0, 0.6) !important;
+        border-radius: 8px !important;
+    }
+    
+    .page-title {
+        font-size: 1.8rem !important;
+        line-height: 1.3 !important;
+        margin-bottom: 10px !important;
+    }
+    
+    .page-subtitle {
+        font-size: 1rem !important;
+        line-height: 1.4 !important;
+    }
+}
+
+/* Mobile Hero Image Fixes */
+@media (max-width: 768px) {
+    /* Fix background-attachment: fixed on mobile */
+    .page-hero,
+    .page-hero.museum-map-hero,
+    .page-hero.opening-hours-hero,
+    .page-hero.group-visits-hero,
+    .page-hero.accessibility-hero,
+    .museum-map-page .page-hero {
+        background-attachment: scroll !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        min-height: 50vh !important;
+        height: 60vh !important;
+    }
+}
+
+/* Mobile Museum Cards */
+@media (max-width: 768px) {
+    .museum-card {
+        margin-bottom: 20px !important;
+        padding: 15px !important;
+    }
+    
+    .museum-card img {
+        width: 100% !important;
+        height: 200px !important;
+        object-fit: cover !important;
+    }
+    
+    .museum-title {
+        font-size: 1.4rem !important;
+        line-height: 1.3 !important;
+        margin-bottom: 10px !important;
+    }
+    
+    .museum-description {
+        font-size: 0.9rem !important;
+        line-height: 1.4 !important;
+    }
+}
+
+/* Mobile Navigation */
+@media (max-width: 768px) {
+    .mainmenu__menu .navbar-nav {
+        flex-direction: column !important;
+        width: 100% !important;
+    }
+    
+    .mainmenu__menu .navbar-nav > li {
+        width: 100% !important;
+        margin: 0 !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    }
+    
+    .mainmenu__menu .navbar-nav > li > a {
+        padding: 15px 20px !important;
+        display: block !important;
+        width: 100% !important;
+    }
+}
+
+/* Mobile Sidebar Info Boxes */
+@media (max-width: 768px) {
+    .info-box {
+        margin-bottom: 20px !important;
+        padding: 15px !important;
+    }
+    
+    .info-box-header {
+        font-size: 1.1rem !important;
+        margin-bottom: 15px !important;
+    }
+    
+    .info-box-header span {
+        font-size: 1.8rem !important;
+        margin-right: 8px !important;
+    }
+    
+    .transport-emoji {
+        font-size: 2.2rem !important;
+        margin-right: 10px !important;
+    }
+    
+    .facilities-grid {
+        grid-template-columns: 1fr !important;
+        gap: 10px !important;
+    }
+    
+    .facility-item {
+        padding: 8px 0 !important;
+        border-bottom: 1px solid #e5e7eb !important;
+    }
+}
+
+/* Mobile Featured Exhibits */
+@media (max-width: 768px) {
+    .featured-exhibits {
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+    
+    .featured-exhibits img {
+        width: 100% !important;
+        height: 250px !important;
+        object-fit: cover !important;
+        border-radius: 8px !important;
+    }
+}
+
+/* Mobile Reviews Section */
+@media (max-width: 768px) {
+    .google-reviews-link {
+        padding: 10px 20px !important;
+        font-size: 0.9rem !important;
+        width: 100% !important;
+        text-align: center !important;
+        margin-top: 20px !important;
+    }
+    
+    .reviews-link-container {
+        margin-top: 20px !important;
+        padding: 0 15px !important;
+    }
+}
+
+/* Mobile Footer */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column !important;
+        text-align: center !important;
+    }
+    
+    .footer-section {
+        margin-bottom: 30px !important;
+        width: 100% !important;
+    }
+    
+    .footer-section h4 {
+        font-size: 1.2rem !important;
+        margin-bottom: 15px !important;
+    }
+    
+    .footer-section ul li {
+        margin-bottom: 8px !important;
+    }
+}
+
+/* Mobile Search */
+@media (max-width: 768px) {
+    .search-wrapper {
+        width: 100% !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .search-wrapper input {
+        font-size: 16px !important; /* Prevents zoom on iOS */
+        padding: 12px 15px !important;
+    }
+}
+
+/* Mobile Container Padding */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+    
+    .page-content {
+        padding: 20px 0 !important;
+    }
+}
+
+/* Mobile Text Sizing */
+@media (max-width: 768px) {
+    body {
+        font-size: 16px !important;
+        line-height: 1.5 !important;
+    }
+    
+    h1 {
+        font-size: 2rem !important;
+        line-height: 1.2 !important;
+    }
+    
+    h2 {
+        font-size: 1.6rem !important;
+        line-height: 1.3 !important;
+    }
+    
+    h3 {
+        font-size: 1.4rem !important;
+        line-height: 1.3 !important;
+    }
+    
+    h4 {
+        font-size: 1.2rem !important;
+        line-height: 1.4 !important;
+    }
+}
+
+/* Mobile Image Optimization */
+@media (max-width: 768px) {
+    img {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+    
+    .museum-image {
+        width: 100% !important;
+        height: auto !important;
+        max-height: 300px !important;
+        object-fit: cover !important;
+    }
+}
+
+/* Mobile Button Fixes */
+@media (max-width: 768px) {
+    .btn {
+        padding: 12px 20px !important;
+        font-size: 1rem !important;
+        min-height: 44px !important; /* iOS touch target */
+    }
+    
+    .btn-lg {
+        padding: 15px 25px !important;
+        font-size: 1.1rem !important;
+    }
+}
+
+/* Mobile Form Fixes */
+@media (max-width: 768px) {
+    input[type="text"],
+    input[type="email"],
+    input[type="search"],
+    textarea,
+    select {
+        font-size: 16px !important; /* Prevents zoom on iOS */
+        padding: 12px 15px !important;
+        border-radius: 6px !important;
+    }
+}
+
+/* Mobile Map Fixes */
+@media (max-width: 768px) {
+    iframe {
+        width: 100% !important;
+        height: 250px !important;
+        border-radius: 8px !important;
+    }
+}
+
+/* Mobile YouTube Video Fixes */
+@media (max-width: 768px) {
+    .youtube-video {
+        width: 100% !important;
+        height: 200px !important;
+    }
+    
+    iframe[src*="youtube"] {
+        width: 100% !important;
+        height: 200px !important;
+    }
+}
+
+/* Mobile Accessibility Improvements */
+@media (max-width: 768px) {
+    /* Ensure touch targets are at least 44px */
+    a, button, input, select, textarea {
+        min-height: 44px !important;
+        min-width: 44px !important;
+    }
+    
+    /* Improve focus visibility */
+    a:focus,
+    button:focus,
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: 2px solid #007cba !important;
+        outline-offset: 2px !important;
+    }
+}
+
+/* Mobile Performance Optimizations */
+@media (max-width: 768px) {
+    /* Reduce animations on mobile for better performance */
+    * {
+        animation-duration: 0.2s !important;
+        transition-duration: 0.2s !important;
+    }
+    
+    /* Optimize background images */
+    .page-hero {
+        will-change: transform !important;
+    }
+}
+
+/* Mobile Migration-Resistant Fixes */
+@media (max-width: 768px) {
+    /* Ensure hero images work on mobile after migration */
+    .page-hero.museum-map-hero,
+    .page-hero.opening-hours-hero,
+    .page-hero.group-visits-hero,
+    .page-hero.accessibility-hero {
+        background-image: url('/wp-content/uploads/2025/10/Museum-maps.webp') !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-attachment: scroll !important;
+        background-repeat: no-repeat !important;
+    }
+    
+    .page-hero.opening-hours-hero {
+        background-image: url('/wp-content/uploads/2025/10/Opening-hours-scaled.jpeg') !important;
+    }
+    
+    .page-hero.group-visits-hero {
+        background-image: url('/wp-content/uploads/2025/10/Group-visits-scaled.jpeg') !important;
+    }
+    
+    .page-hero.accessibility-hero {
+        background-image: url('/wp-content/uploads/2025/10/Accessibility-scaled.jpeg') !important;
+    }
+}

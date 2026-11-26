@@ -1,0 +1,156 @@
+/**
+ * Migration-Resistant Hero Images CSS
+ * This file ensures hero images persist through migrations
+ * DO NOT DELETE - Critical for resources section pages
+ */
+
+/* Museum Map Hero - Migration Resistant */
+.page-hero.museum-map-hero {
+    background-image: url('/wp-content/uploads/2025/10/Museum-maps.webp') !important;
+    background-size: cover !important;
+    background-position: center 30% !important;
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+    position: relative !important;
+}
+
+/* Opening Hours Hero - Migration Resistant */
+.page-hero.opening-hours-hero {
+    background-image: url('/wp-content/uploads/2025/10/Opening-hours-scaled.jpeg') !important;
+    background-size: cover !important;
+    background-position: center 40% !important;
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+    position: relative !important;
+}
+
+/* Group Visits Hero - Migration Resistant */
+.page-hero.group-visits-hero {
+    background-image: url('/wp-content/uploads/2025/10/Group-visits-scaled.jpeg') !important;
+    background-size: cover !important;
+    background-position: center 35% !important;
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+    position: relative !important;
+}
+
+/* Accessibility Hero - Migration Resistant */
+.page-hero.accessibility-hero {
+    background-image: url('/wp-content/uploads/2025/10/Accessibility-scaled.jpeg') !important;
+    background-size: cover !important;
+    background-position: center 25% !important;
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+    position: relative !important;
+}
+
+/* Fallback System - Multiple Backup Locations */
+.page-hero.museum-map-hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('/wp-content/uploads/2025/10/1.-British-Museum-Hero-Image.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+.page-hero.opening-hours-hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('/wp-content/uploads/2025/10/2.-2-Willow-Road-Hero-Image.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+.page-hero.group-visits-hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('/wp-content/uploads/2025/10/3.-Natural-History-Museum-Hero-Image.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+.page-hero.accessibility-hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('/wp-content/uploads/2025/10/4.-Science-Museum-Hero-Image.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+/* Show fallback if primary image fails */
+.page-hero.fallback-active::after {
+    opacity: 1 !important;
+}
+
+/* Ensure content stays above fallback */
+.page-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Critical: Force hero images to display even after migration */
+.london-museums-page .page-hero {
+    min-height: 60vh !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Emergency fallback for resources pages */
+body.page-template-page .page-hero {
+    background-image: url('/wp-content/uploads/2025/10/1.-British-Museum-Hero-Image.jpeg') !important;
+}
+
+body.page-template-page .page-hero[class*="museum-map"] {
+    background-image: url('/wp-content/uploads/2025/10/Museum-maps.webp') !important;
+}
+
+body.page-template-page .page-hero[class*="opening-hours"] {
+    background-image: url('/wp-content/uploads/2025/10/Opening-hours-scaled.jpeg') !important;
+}
+
+body.page-template-page .page-hero[class*="group-visits"] {
+    background-image: url('/wp-content/uploads/2025/10/Group-visits-scaled.jpeg') !important;
+}
+
+body.page-template-page .page-hero[class*="accessibility"] {
+    background-image: url('/wp-content/uploads/2025/10/Accessibility-scaled.jpeg') !important;
+}
+
